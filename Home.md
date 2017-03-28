@@ -38,3 +38,18 @@ AutoWiring by name:
 	<bean name="employeeRepository" class="com.bhajan.repository.EmployeeRepositoryStubImpl"/>
 	<bean name="employeeService" class="com.bhajan.service.EmployeeServiceImpl" autowire="byName"/>
     </beans>
+
+Annotation based autowiring
+
+Member variable
+
+  @Service("employeeService")
+  public class EmployeeServiceImpl implements EmployeeService {
+	
+	@Autowired
+	private EmployeeRepositoryStub employeeRepository;
+
+	@Override
+	public List<Employee> findAll() {
+		return employeeRepository.findAll();
+	}
