@@ -53,3 +53,13 @@ Member variable
 	public List<Employee> findAll() {
 		return employeeRepository.findAll();
 	}
+
+By setter
+
+	private EmployeeRepositoryStub employeeRepository;
+
+	@Autowired
+	public void setEmployeeRepository(EmployeeRepositoryStub employeeRepository) {
+		this.employeeRepository = employeeRepository;
+	}
+
