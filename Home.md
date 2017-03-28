@@ -63,3 +63,11 @@ By setter
 		this.employeeRepository = employeeRepository;
 	}
 
+By constructor
+
+	private EmployeeRepositoryStub employeeRepository;
+
+	@Autowired
+	public EmployeeServiceImpl(EmployeeRepositoryStub employeeRepository){
+		this.employeeRepository = employeeRepository;
+	}
