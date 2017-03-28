@@ -18,4 +18,23 @@ Wiring by constructor:
 	</bean>
     </beans>
 
+AutoWiring by constructor:
 
+    <beans>
+	<bean name="employeeRepository" class="com.bhajan.repository.EmployeeRepositoryStubImpl"/>
+	<bean name="employeeService" class="com.bhajan.service.EmployeeServiceImpl" autowire="constructor"/>
+    </beans>
+
+AutoWiring by type:
+
+    <beans>
+	<bean name="employeeRepository" class="com.bhajan.repository.EmployeeRepositoryStubImpl"/>
+	<bean name="employeeService" class="com.bhajan.service.EmployeeServiceImpl" autowire="byType"/>
+    </beans>
+
+AutoWiring by name:
+
+    <beans>
+	<bean name="employeeRepository" class="com.bhajan.repository.EmployeeRepositoryStubImpl"/>
+	<bean name="employeeService" class="com.bhajan.service.EmployeeServiceImpl" autowire="byName"/>
+    </beans>
