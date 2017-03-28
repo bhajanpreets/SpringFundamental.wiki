@@ -10,6 +10,7 @@ Wiring by reference:
     </beans>
 
 Wiring by constructor:
+
     <beans>
 	<bean name="employeeRepository" class="com.bhajan.repository.EmployeeRepositoryStubImpl"/>
 	<bean name="employeeService" class="com.bhajan.service.EmployeeServiceImpl">
