@@ -43,8 +43,8 @@ Annotation based autowiring
 
 Member variable
 
-  @Service("employeeService")
-  public class EmployeeServiceImpl implements EmployeeService {
+        @Service("employeeService")
+        public class EmployeeServiceImpl implements EmployeeService {
 	
 	@Autowired
 	private EmployeeRepositoryStub employeeRepository;
